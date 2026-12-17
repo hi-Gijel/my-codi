@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>체형 타입 테스트</title>
+<meta name="description" content="1분 설문으로 내 체형 타입을 알고, 나에게 맞게 입는 법을 코디로 확인해 보세요.">
+<meta name="theme-color" content="#ffd93b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="체형 타입 테스트">
+<meta property="og:description" content="사진처럼 입었는데 왜 나만 어색할까? 1분이면 내 체형에 맞는 코디를 알 수 있어요.">
+<!-- 배포한 다음 주소를 넣고 주석을 풀면 카카오톡 링크에 그림이 나온다
+<meta property="og:image" content="https://내주소.vercel.app/images/og.jpg">
+-->
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Nanum+Pen+Script&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="app" aria-live="off"><div class="in stack" style="padding-top:72px"><h1>사진처럼 입었는데<br>왜 나만 어색할까?</h1><p role="status">코디를 불러오고 있어요</p></div></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<noscript>이 테스트를 하려면 브라우저에서 JavaScript를 켜 주세요.</noscript>
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/content.js"></script>
+<script src="js/diagnose.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
