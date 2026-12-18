@@ -23,7 +23,7 @@ const SUPABASE_KEY = 'sb_publishable_...';
 
 1. [vercel.com/drop](https://vercel.com/drop)에 로그인하고 **`web` 폴더**를 끌어다 놓는다. 바깥 폴더째 올리지 않는다.
 2. 프로젝트 이름을 정하고 **Deploy**를 누르면 주소가 나온다.
-3. 카카오톡 링크에 그림을 넣으려면 `web/index.html`의 `og:image` 줄에 그 주소를 넣고 주석을 푼 다음 다시 배포한다.
+3. 주소가 바뀌면 `web/index.html`의 `og:url`, `og:image` 주소도 바꿔서 다시 배포한다. 지금 주소는 https://my-codi-ebon.vercel.app 이다.
 
 **다시 배포할 때는 Vercel 대시보드의 해당 프로젝트 위에 `web` 폴더를 놓는다.** vercel.com/drop에 또 놓으면 새 프로젝트가 생겨 주소가 바뀐다.
 
